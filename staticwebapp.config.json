@@ -1,0 +1,9 @@
+{
+  "routes": [
+    {
+      "route": "/*",
+      "redirect": "https://www.australis-expedition.com",
+      "statusCode": 301
+    }
+  ]
+}
